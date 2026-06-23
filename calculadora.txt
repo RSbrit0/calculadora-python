@@ -1,0 +1,3 @@
+chmod +x python_execute.sh
+chmod 744 python_execute.sh
+./python_execute.sh
